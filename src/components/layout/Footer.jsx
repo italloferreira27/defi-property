@@ -52,7 +52,7 @@ function Footer() {
               </li>
               <li className="flex items-center text-secondary-300 text-sm">
                 <FiMail className="mr-2" />
-                <span>contact@valorinvest.com</span>
+                <span>contact@company.com</span>
               </li>
               <li className="flex items-center text-secondary-300 text-sm">
                 <FiMapPin className="mr-2" />

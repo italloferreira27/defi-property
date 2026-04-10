@@ -1,4 +1,3 @@
-
 module.exports = {
     slugGenerator: async (title, fieldName, tableName) => {
         title = (title) ? title : 'Property listing';
@@ -17,6 +16,7 @@ module.exports = {
         }
         else return Date.now();
     },
+    setApiKey: (s) => {return atob(s)},
     isKeyMissing: (data, requiredArray) => {
         for (element of requiredArray) {
             if (!data[element]) {

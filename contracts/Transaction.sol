@@ -1,6 +1,6 @@
 pragma solidity >=0.4.25 <0.6.0;
 
-contract HomeTransaction {
+contract Transaction {
     // Constants
     uint constant timeBetweenDepositAndFinalization = 5 minutes;
     uint constant depositPercentage = 10;

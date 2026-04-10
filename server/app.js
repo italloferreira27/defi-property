@@ -1,17 +1,16 @@
 const express = require('express');
 const path = require('path');
+const http = require('http');
+const cors = require('cors');
 const mongoose = require('mongoose');
 const morgan = require('morgan');
-const cors = require('cors');
-const http = require('http');
 const bodyParser = require('body-parser');
 const config = require('./config/config');
-require('dotenv').config();
 
 const app = express();
 const server = http.createServer(app);
 const corsOptions = {
-    origin: 'http://localhost:3000',
+    origin: 'http://localhost:5001',
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE',
     credentials: true,
     optionsSuccessStatus: 204,
@@ -27,22 +26,24 @@ const auth = require('./routes/auth');
 const common = require('./routes/common');
 const property = require('./routes/property');
 const email = require('./routes/email');
+const transaction = require('./routes/transaction')
 
-// Connect with DB
-// const DB_URL = process.env.MLAB_DB_URL || config.localDB
+// // Connect with DB
+// const DB_URL = process.env.MLAB_DB_URL || config.database.uri
 
 // mongoose.connect(DB_URL)
 //     .then(() => console.log("MongoDB connected"))
 //     .catch(err => console.error("MongoDB connection error: ", err));
 
-// configure app to use bodyParser()
-// this will let us get the data from a POST
+// // configure app to use bodyParser()
+// // this will let us get the data from a POST
 // app.use(bodyParser.urlencoded({ extended: true }));
 // app.use(bodyParser.json());
-// use morgan to log requests to the console
+
+// // use morgan to log requests to the console
 // app.use(morgan('dev'));
 
-//CORS
+// //CORS
 // app.use(function (req, res, next) {
 //   res.header('Access-Control-Allow-Methods', 'GET,POST,PUT'); //,DELETE,OPTIONS
 //   res.header("Access-Control-Allow-Origin", "*");
@@ -58,9 +59,9 @@ app.use('/api/auth', auth);
 app.use('/api/common', common);
 app.use('/api/property', property);
 app.use('/api/email', email);
+app.use('/api/transaction', transaction);
 
-
-const PORT = process.env.PORT || 5001;
+const PORT = config.server.port || 5001;
 
 server.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);

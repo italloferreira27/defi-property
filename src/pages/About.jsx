@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 import { FiUsers, FiDollarSign, FiGlobe, FiShield, FiBriefcase, FiAward } from 'react-icons/fi';
 import { FaBitcoin, FaEthereum, FaHandshake } from 'react-icons/fa';
 import { SiChainlink } from 'react-icons/si';
-import MehdiRezakhani_Pic from '../assets/MehdiRezakhani2.jpeg'
 
 function About() {
   const stats = [
@@ -30,27 +29,27 @@ function About() {
 
   const team = [
     {
-      name: 'Alessandro Santos Alves',
-      role: 'CEO & Founder',
+      name: 'Lorem Ipsum',
+      role: 'Lorem Ipsum',
       image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
       bio: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi amet debiti'
     },
     {
-      name: 'Roman Cole',
-      role: 'CTO',
-      image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80',
-      bio: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi amet debiti'
-    },
-    {
-      name: 'Mehdi Rezakhani',
-      role: 'Web & Mobile Developer',
-      image: MehdiRezakhani_Pic,
+      name: 'Lorem Ipsum',
+      role: 'Lorem Ipsum',
+      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
       bio: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi amet debiti'
     },
     {
       name: 'Lorem Ipsum',
-      role: 'Software Engineer',
-      image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80',
+      role: 'Lorem Ipsum',
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+      bio: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi amet debiti'
+    },
+    {
+      name: 'Lorem Ipsum',
+      role: 'Lorem Ipsum',
+      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
       bio: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi amet debiti'
     }
   ];

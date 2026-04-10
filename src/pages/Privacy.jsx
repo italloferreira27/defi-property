@@ -106,7 +106,7 @@ Continue using our platform after changes constitutes acceptance of the updated 
       title: 'Contact Us',
       content: `For privacy-related inquiries:
 
-Email: privacy@valorinvest.com
+Email: privacy@company.com
 Address: 123 Privacy Street, Real City, RC 12345
 
 We aim to respond to all inquiries within 48 hours.`

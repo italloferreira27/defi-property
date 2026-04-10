@@ -1,71 +1,58 @@
 # DeFi Real Estate
 
-This is a modern real estate investment platform that combines traditional property investing with cryptocurrency payments. Built with React and Tailwind CSS, it mirrors the functionality of Arrived.com while adding blockchain-based transaction capabilities.
+## Prerequisites
 
-## Key Features
+Before you begin, ensure your environment meets the following requirements:
 
-- Cryptocurrency-enabled property transactions
-- Mobile-responsive design
-- SEO-optimized architecture
-- Real-time market data integration
-- Interactive 3D property visualization
-- Smart contract integration for secure transactions
+1. **Node.js** (version **18.x** or higher) [[Download](https://nodejs.org/)]
+2. **Git** [[Download](https://git-scm.com/downloads)]
+3. **Code Editor** (optional) [[VS Code](https://code.visualstudio.com/)]
 
-## Technical Overview
+## Getting Started
 
-The platform is built using:
+### 1. Clone the Repository
 
-- React for component-based architecture
-- Tailwind CSS for responsive styling
-- Node.js for scalable backend architecture
-- React Router for client-side routing
-- Three.js for 3D property visualizations
-- Web3.js for blockchain interactions
+```bash
+git clone <repository-url>
+cd <repository-folder>
+```
 
-## How to Run Locally
-
-Install Node v20 or higher.
-
-Clone the repository and install dependencies:
+### 2. Install Dependencies
 
 ```bash
 npm install
 ```
 
-Run the local development server:
+### 3. Running the Application
 
 ```bash
-npm start
+npm run dev
 ```
 
-The app will be available at `http://locahost:3000`.
+Once the server is running, open your web browser and navigate to: `http://localhost:3000/`
 
-## Core Components
+## Troubleshooting
 
-1. **Home Page** - Hero Section with value proposition
+### - Check Node.js version
 
-- Featured Properties Grid (3 properties)
-- "Why Choose Us" highlighting crypto benefits
-- Investment Guide with step-by-step process
-- Blog Preview with latest 3 posts
-- Discord Community Section
+```bash
+node -v
+```
 
-2. **Properties Page**
+### - Clear Dependencies
 
-- Filterable property grid
-- Advanced search functionality
-- Detailed property cards
-- Three.js 3D visualization
+```bash
+rm -rf node_modules package-lock.json
+```
 
-3. **About Us Page**
+### - Clean npm Cache
 
-- Company vision and mission
-- Team profiles
-- Platform statistics
+```bash
+npm cache clean --force
+```
 
-4. **Blog Section**
+### - Reinstall Dependencies
 
-- Category filtering
-- Search functionality
-- Author profiles
-- Social sharing buttons
+```bash
+npm install
+```
